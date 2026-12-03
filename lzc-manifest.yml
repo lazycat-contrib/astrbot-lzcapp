@@ -9,8 +9,8 @@ application:
 services:
   astrbot:
     # soulter/astrbot:v4.25.5
-    # upstream: docker.io/soulter/astrbot:v4.30.0
-    image: registry.lazycat.cloud/czyt/soulter/astrbot:a1a1638c41297026
+    # upstream: docker.io/soulter/astrbot:v4.30.3
+    image: registry.lazycat.cloud/czyt/soulter/astrbot:dd66882b489c7eab
     environment:
       - TZ=Asia/Shanghai
     binds:
